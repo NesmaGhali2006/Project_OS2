@@ -1,27 +1,19 @@
 apiVersion: apps/v1
-
 kind: Deployment
-
 metadata:
   name: glowup-deployment
-
 spec:
   replicas: 3
-
   selector:
     matchLabels:
       app: glowup
-
   template:
     metadata:
       labels:
         app: glowup
-
     spec:
       containers:
         - name: glowup-container
-
-          image: YOUR_DOCKERHUB_USERNAME/glowup-skincare:latest
-
+          image: ${{ secrets.DOCKER_USERNAME}}/glowup-skincare:latest
           ports:
             - containerPort: 80
