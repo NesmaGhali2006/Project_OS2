@@ -272,8 +272,6 @@ skinCards.forEach(card => {
 });
 
 
-// Load Previous Selection
-
 const savedSkinType = localStorage.getItem("selectedSkinType");
 
 if (savedSkinType && products[savedSkinType]) {
