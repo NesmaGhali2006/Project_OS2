@@ -5,12 +5,12 @@ metadata:
 spec:
   selector:
     matchLabels:
-      my_label: glowup
+      app: glowup
   replicas: 3
   template:
     metadata:
       labels:
-        my_label: glowup
+        app: glowup
     spec:
       containers:
         - name: glowup-container
