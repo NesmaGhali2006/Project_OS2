@@ -5,15 +5,14 @@ metadata:
 spec:
   selector:
     matchLabels:
-      app: glowup
+      my_label: glowup
   replicas: 3
   template:
     metadata:
       labels:
-        app: glowup
+        my_label: glowup
     spec:
       containers:
         - name: glowup-container
           image: nesmaghali/glowup-skincare:latest
-          ports:
-            - containerPort: 80
+         
